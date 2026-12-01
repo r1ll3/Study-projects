@@ -17,11 +17,9 @@ public class RaceCheckpoint : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("CHECKPOINT TOUCHED " + gameObject.name);
-
         if (raceManager == null)
             return;
-        
+
         if (isFinishLine)
         {
             raceManager.PlayerCrossedFinishLine(other);
@@ -31,7 +29,7 @@ public class RaceCheckpoint : MonoBehaviour
             raceManager.PlayerCrossedCheckpoint(
                 checkpointIndex,
                 other
-                );
+            );
         }
     }
 }
