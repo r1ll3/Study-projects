@@ -1,6 +1,5 @@
 using UnityEngine;
-
-public class CameraFollow : MonoBehaviour;
+public class CameraFollow : MonoBehaviour
 {
     [SerializeField] private Transform target;
     [SerializeField] private Vector3 offset = new Vector3(0f, 0f, -10f);
@@ -11,7 +10,7 @@ public class CameraFollow : MonoBehaviour;
     private void LastUpdate()
     {
         if (target == null)
-          return;
+            return;
         Vector3 desiredPosition = target.position + offset;
 
         transform.position = Vector3.SmoothDamp(
