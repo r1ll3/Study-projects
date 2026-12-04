@@ -3,7 +3,7 @@ public class CameraFollow : MonoBehaviour
 {
     [SerializeField] private Transform target;
     [SerializeField] private Vector3 offset = new Vector3(0f, 0f, -10f);
-    [SerializeField] private float smoothSpeef = 0.15f;
+    [SerializeField] private float smoothSpeed = 0.15f;
 
     private Vector3 velocity = Vector3.zero;
 
